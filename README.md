@@ -3,6 +3,9 @@
 
 <img src="assets/logo.png" alt="Soul-SG logo" width="120">
 
+# Soul-SG
+
+
 ### Feel every song. See every line.
 
 A desktop music player for Windows that brings your music, playlists and lyrics<br>
