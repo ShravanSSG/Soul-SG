@@ -183,10 +183,13 @@ Bug reports and suggestions are welcome through the repository’s **Issues** ta
 ## 👨‍💻 Developer
 
 <div align="center">
+    
+<img src="assets/i.png" alt="Soul-SG logo" width="120">
 
-### Shravan Ghogare
+### _Shravan Ghogare_
+
 **Creator and Developer of Soul-SG**
 
-Shravan Ghogare develops Soul-SG, a desktop music application for Windows.
+_Shravan Ghogare_ develops Soul-SG, a desktop music application for Windows.
 
 </div>
