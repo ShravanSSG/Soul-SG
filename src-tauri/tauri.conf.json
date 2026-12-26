@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Soul-SG",
+  "version": "1.11.0",
+  "identifier": "com.soulsg.desktop.rust",
+  "build": {
+    "frontendDist": "../app-dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "create": false,
+        "title": "Soul-SG",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 760,
+        "minHeight": 560,
+        "center": true,
+        "decorations": false,
+        "backgroundColor": "#000000",
+        "resizable": true,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Shravan Ghogare",
+    "copyright": "© 2026 Shravan Ghogare",
+    "category": "Music",
+    "shortDescription": "SoulSG: By Shravan Ghogare",
+    "longDescription": "SoulSG: By Shravan Ghogare\nAccess the adfree music",
+    "icon": [
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "compression": "lzma",
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "displayLanguageSelector": false,
+        "languages": ["English"],
+        "installerHooks": "installer/hooks.nsh"
+      }
+    }
+  }
+}

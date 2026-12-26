@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+app-dist/
+out/
+.output/
+.wxt/
+release/
+target/
+*.tsbuildinfo
+
+# Local caches & tool state
+/.cargo-target/
+/.cargo-target-tauri/
+/.pnpm-store/
+/.pnpm-home/
+
+# Local environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Built extension zips (extension: pnpm package)
+app/public/downloads/
+
+# Local logs, backups, release candidates & OS files
+*.log
+backups/
+release-candidates/
+.DS_Store
+Thumbs.db
+
+# Additional secrets and signing files
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Third-party fonts excluded from public redistribution
+app/src/assets/fonts/sf-pro-display-regular.woff2
+app/src/assets/fonts/sf-pro-display-bold.woff2

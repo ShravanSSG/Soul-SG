@@ -1,0 +1,19 @@
+{
+  "name": "soulsg-web",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.11.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @soulsg/app dev",
+    "dev:ext": "pnpm --filter @soulsg/extension dev",
+    "dev:ext:firefox": "pnpm --filter @soulsg/extension dev:firefox",
+    "build": "pnpm -r build",
+    "build:site": "pnpm --filter @soulsg/extension package && pnpm --filter @soulsg/app build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "fixtures": "node scripts/capture-fixtures.mjs"
+  }
+}
